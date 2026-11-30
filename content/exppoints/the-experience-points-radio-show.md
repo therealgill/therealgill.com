@@ -8,7 +8,7 @@ draft: false
 >
 > \- MG
 
-| Season/Episode | Air Date | Title | Audio |
+| Episode | Air Date | Title | Audio |
 | --- | --- | --- | --- |
 | S15E08 | 04-17-2019 | Goodbye, Farewell, and Amen | {{< audio src="https://media.therealgill.com/uploads/exppoints/audio/radio/S15E08-04-17-2019.mp3" >}} |
 | S15E07 | 04-03-2019 | Let's Talk About Bioware | {{< audio src="https://media.therealgill.com/uploads/exppoints/audio/radio/S15E07-04-03-2019.mp3" >}} |
@@ -222,16 +222,38 @@ draft: false
 
 <style>
   .datatable-wrapper {
-    width: fit-content;
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  .datatable-wrapper .datatable-table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
   }
   .datatable-wrapper .datatable-table thead th,
   .datatable-wrapper .datatable-table tbody td {
     vertical-align: middle;
     padding-top: 0.4rem;
     padding-bottom: 0.4rem;
+    min-width: 0;
+  }
+  .datatable-wrapper .datatable-table th:nth-child(1),
+  .datatable-wrapper .datatable-table td:nth-child(1) {
+    width: 11%;
+  }
+  .datatable-wrapper .datatable-table th:nth-child(2),
+  .datatable-wrapper .datatable-table td:nth-child(2) {
+    width: 15%;
+  }
+  .datatable-wrapper .datatable-table th:nth-child(3),
+  .datatable-wrapper .datatable-table td:nth-child(3) {
+    width: 36%;
+  }
+  .datatable-wrapper .datatable-table th:nth-child(4),
+  .datatable-wrapper .datatable-table td:nth-child(4) {
+    width: 38%;
   }
   .datatable-wrapper .datatable-table tbody td:nth-child(2) {
     white-space: nowrap;
@@ -249,7 +271,93 @@ draft: false
   }
   .datatable-wrapper .datatable-table th:nth-child(4),
   .datatable-wrapper .datatable-table td:nth-child(4) {
-    min-width: 320px;
+    min-width: 0;
+  }
+  @media (max-width: 768px) {
+    .datatable-wrapper {
+      width: 100%;
+    }
+    .datatable-wrapper .datatable-table,
+    .datatable-wrapper .datatable-table tbody {
+      display: block;
+      width: 100%;
+    }
+    .datatable-wrapper .datatable-table {
+      min-width: 0;
+    }
+    .datatable-wrapper .datatable-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .datatable-wrapper .datatable-table tbody tr {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      border-right: 1px solid rgba(127, 127, 127, 0.45);
+      border-bottom: 1px solid rgba(127, 127, 127, 0.45);
+      border-left: 1px solid rgba(127, 127, 127, 0.45);
+    }
+    .datatable-wrapper .datatable-table tbody tr:first-child {
+      border-top: 1px solid rgba(127, 127, 127, 0.45);
+    }
+    .datatable-wrapper .datatable-table tbody tr:nth-child(even) td {
+      background-color: rgba(127, 127, 127, 0.12);
+    }
+    .datatable-wrapper .datatable-table tbody td {
+      display: block;
+      min-width: 0;
+      border: 0;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(1),
+    .datatable-wrapper .datatable-table tbody td:nth-child(3) {
+      border-right: 1px solid rgba(127, 127, 127, 0.45);
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(1),
+    .datatable-wrapper .datatable-table tbody td:nth-child(2) {
+      border-bottom: 1px solid rgba(127, 127, 127, 0.45);
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(n) {
+      width: auto;
+      box-sizing: border-box;
+    }
+    .datatable-wrapper .datatable-table tbody td::before {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-weight: 700;
+      font-size: 0.75rem;
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(1)::before {
+      content: "Episode";
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(2)::before {
+      content: "Air Date";
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(3) {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(3)::before {
+      content: "Title";
+    }
+    .datatable-wrapper .datatable-table th:nth-child(4),
+    .datatable-wrapper .datatable-table tbody td:nth-child(4) {
+      min-width: 0;
+    }
+    .datatable-wrapper .datatable-table tbody td:nth-child(4)::before {
+      content: "Audio";
+    }
+    .datatable-wrapper .datatable-table tbody audio {
+      width: 100%;
+    }
   }
 </style>
 
