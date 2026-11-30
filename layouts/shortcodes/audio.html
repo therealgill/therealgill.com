@@ -1,0 +1,3 @@
+<audio controls preload="{{ .Get "preload" | default "none" }}" onplay="if (document.__hugoExclusiveAudioPlayer && document.__hugoExclusiveAudioPlayer !== this) document.__hugoExclusiveAudioPlayer.pause(); document.__hugoExclusiveAudioPlayer = this;">
+    <source src="{{ .Get "src" }}">
+</audio>

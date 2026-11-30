@@ -51,7 +51,7 @@ maxSeeAlsoItems = 5
 # Custom CSS
 customCSS = []
 # Custom SCSS, file path is relative to Hugo's asset folder (default: {your project root}/assets)
-customSCSS = []
+customSCSS = ["style.scss"]
 
 # Custom JS
 customJS = []
@@ -110,16 +110,21 @@ rel = "alternate"
 type = "application/rss+xml"
 
 [[menu.main]]
-  name = "About Me"
+  name = "[About Me]"
   url = "./about/"
   weight = 10
 
 [[menu.main]]
-  name = "Blog"
+  name = "[Blog]"
   url = "./blog/"
   weight = 20
 
 [[menu.main]]
-  name = "Projects"
-  url = "./projects/"
+  name = "[Experience Points]"
+  url = "./exppoints/"
   weight = 30
+
+[[menu.main]]
+  name = "[Projects]"
+  url = "./projects/"
+  weight = 40

@@ -1,0 +1,41 @@
+/* Center tables (and their captions) when wrapped in .table-center */
+.table-center {
+  text-align: center;
+}
+
+.table-center table {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Ensure figures in articles are centered and have clean vertical spacing */
+article figure {
+  margin: 1.5rem auto;
+  text-align: center;
+
+  img {
+    display: inline-block;
+    margin-left: auto;
+    margin-right: auto;
+    vertical-align: middle;
+  }
+
+  a:has(> img) {
+    display: inline-block;
+  }
+}
+
+/* Standalone images directly in article or paragraph */
+article > img,
+article > p > img,
+article > a > img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Preserve inline display for images inside tables */
+table img {
+  display: inline;
+  margin: 0;
+}
