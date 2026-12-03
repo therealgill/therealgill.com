@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Artificial Inteligence on [TheRealGill]</title><link>https://therealgill.com/tags/artificial-inteligence/</link><description>Recent content in Artificial Inteligence on [TheRealGill]</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 01 Apr 2023 01:26:48 +0000</lastBuildDate><atom:link href="https://therealgill.com/tags/artificial-inteligence/index.xml" rel="self" type="application/rss+xml"/><item><title>Adventures in Generating</title><link>https://therealgill.com/2023/04/01/adventures-in-generating/</link><pubDate>Sat, 01 Apr 2023 01:26:48 +0000</pubDate><guid>https://therealgill.com/2023/04/01/adventures-in-generating/</guid><description>&lt;!-- wp:paragraph --&gt;
+&lt;p&gt;Since late 2022 I have been generating social media profile images using a custom trained model based on Stable Diffusion 1.5. Almost monthly, I would create a new (sometimes themed) image to post to Facebook, Discord, and Google. The following images were generated:&lt;/p&gt;
+&lt;!-- /wp:paragraph --&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th style="text-align: center"&gt;&lt;/th&gt;
+ &lt;th style="text-align: center"&gt;&lt;/th&gt;
+ &lt;th style="text-align: center"&gt;&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: center"&gt;&lt;a href="https://therealgill.com/images/therealgill/2023/03/313893577_10106489854092674_2631976157123245002_n.jpg" &gt;&lt;img src="https://therealgill.com/images/therealgill/2023/03/313893577_10106489854092674_2631976157123245002_n.jpg" alt="AI-generated portrait 1"&gt;&lt;/a&gt;&lt;/td&gt;
+ &lt;td style="text-align: center"&gt;&lt;a href="https://therealgill.com/images/therealgill/2023/03/317066595_10106578263734044_5386493232732299796_n.jpg" &gt;&lt;img src="https://therealgill.com/images/therealgill/2023/03/317066595_10106578263734044_5386493232732299796_n.jpg" alt="AI-generated portrait 2"&gt;&lt;/a&gt;&lt;/td&gt;
+ &lt;td style="text-align: center"&gt;&lt;a href="https://therealgill.com/images/therealgill/2023/03/323770689_871174490863573_4358369799981364400_n.jpg" &gt;&lt;img src="https://therealgill.com/images/therealgill/2023/03/323770689_871174490863573_4358369799981364400_n.jpg" alt="AI-generated portrait 3"&gt;&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: center"&gt;&lt;a href="https://therealgill.com/images/therealgill/2023/03/328136031_881487763066327_7067658681354797543_n.jpg" &gt;&lt;img src="https://therealgill.com/images/therealgill/2023/03/328136031_881487763066327_7067658681354797543_n.jpg" alt="AI-generated portrait 4"&gt;&lt;/a&gt;&lt;/td&gt;
+ &lt;td style="text-align: center"&gt;&lt;a href="https://therealgill.com/images/therealgill/2023/03/338160647_5797484237028945_398394955533183124_n.jpg" &gt;&lt;img src="https://therealgill.com/images/therealgill/2023/03/338160647_5797484237028945_398394955533183124_n.jpg" alt="AI-generated portrait 5"&gt;&lt;/a&gt;&lt;/td&gt;
+ &lt;td style="text-align: center"&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;!-- wp:paragraph --&gt;
+&lt;p&gt;The first few were stylized, and most people that asked about them wanted to know what phone-app I used and what the 'filter' was called. The final image though... Before I explain to people that that image is not really me, and I am not really being &lt;em&gt;'blinded by the light'&lt;/em&gt;, they want to know where I was, or why I am not smiling. Anyone that has played around with Stable Diffusion knows that a 'perfect' image is hard to achieve, and requires a lot of 'prompt engineering,' the term used to describe building text descriptors of the image you want generated. For every good image there are many bad ones. Stylized images are easier in a lot of ways; the uncanny valley isn't so important when you want someone to look like they are from a comic book. Still, strange artifacts can present themselves. Take a look at some of these images, and notice the duplicated limbs and features.&lt;/p&gt;</description></item><item><title>The AI Generation</title><link>https://therealgill.com/2023/03/31/the-ai-generation/</link><pubDate>Fri, 31 Mar 2023 17:38:04 +0000</pubDate><guid>https://therealgill.com/2023/03/31/the-ai-generation/</guid><description>&lt;!-- wp:paragraph --&gt;
+&lt;p&gt;Foreword: We live in an amazing time. With little technical effort, nearly anyone can utilize existing AI offerings to create. This short blog entry was generated using ChatGPT. The resulting article was then 'read' by an ElevenLab's VoiceLab model that was created from a few short samples of my voice. The header image was created using Stable Diffusion, with the prompt: '&lt;em&gt;mathematic symbols floating in a cosmic void, bright neon colors, particle effects, 8k, highly detailed&lt;/em&gt;'.&lt;/p&gt;</description></item></channel></rss>
