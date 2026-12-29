@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Linux on [TheRealGill]</title><link>https://therealgill.com/categories/linux/</link><description>Recent content in Linux on [TheRealGill]</description><generator>Hugo</generator><language>en</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://therealgill.com/categories/linux/index.xml" rel="self" type="application/rss+xml"/><item><title>Year of the Linux Desktop!</title><link>https://therealgill.com/blog/year-of-the-linux-desktop/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/year-of-the-linux-desktop/</guid><description>&lt;h2 id="tldr"&gt;
+ TLDR
+ &lt;a class="heading-link" href="#tldr"&gt;
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"&gt;&lt;/i&gt;
+ &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
+ &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Several months ago I finally did it. I switched my main desktop from Windows 11 to Linux; specifically, Bazzite. Why? How? Did it hurt? Read on!&lt;/p&gt;
+&lt;h2 id="what-is-an-operating-system"&gt;
+ What is an Operating System?
+ &lt;a class="heading-link" href="#what-is-an-operating-system"&gt;
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"&gt;&lt;/i&gt;
+ &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
+ &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;An operating system is the most crucial component of a computer&amp;rsquo;s software stack, that brokers communication between software and hardware. It acts as the intermediary between applications, programs, and user commands, and the hardware the computer is running on. It manages scheduling CPU time and memory, as well as abstracting numerous other components of a system in a way that may be consumed more easily by software installed. There have been hundreds of different operating systems in the last 50 years, but the biggest names in the space are Windows, macOS, Unix, and Linux.&lt;/p&gt;</description></item></channel></rss>

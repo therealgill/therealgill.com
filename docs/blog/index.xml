@@ -5,7 +5,22 @@
  &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
  &lt;/a&gt;
 &lt;/h2&gt;
-&lt;p&gt;I wrote a web app for my Carrier ComfortZone II zoning system. It runs in a Docker container on my Unraid server, talks to the HVAC panel over a little USB adapter, and gives me a dashboard, history charts, alerts, and Home Assistant integration. It is free, open source, and (as of this writing) it is in the Unraid app store. Why? How? Did anything catch fire? Read on!&lt;/p&gt;</description></item><item><title>Legacy Blog, Imported!</title><link>https://therealgill.com/blog/legacy-blog-imported/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/legacy-blog-imported/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;I wrote a web app for my Carrier ComfortZone II zoning system. It runs in a Docker container on my Unraid server, talks to the HVAC panel over a little USB adapter, and gives me a dashboard, history charts, alerts, and Home Assistant integration. It is free, open source, and (as of this writing) it is in the Unraid app store. Why? How? Did anything catch fire? Read on!&lt;/p&gt;</description></item><item><title>Year of the Linux Desktop!</title><link>https://therealgill.com/blog/year-of-the-linux-desktop/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/year-of-the-linux-desktop/</guid><description>&lt;h2 id="tldr"&gt;
+ TLDR
+ &lt;a class="heading-link" href="#tldr"&gt;
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"&gt;&lt;/i&gt;
+ &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
+ &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Several months ago I finally did it. I switched my main desktop from Windows 11 to Linux; specifically, Bazzite. Why? How? Did it hurt? Read on!&lt;/p&gt;
+&lt;h2 id="what-is-an-operating-system"&gt;
+ What is an Operating System?
+ &lt;a class="heading-link" href="#what-is-an-operating-system"&gt;
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"&gt;&lt;/i&gt;
+ &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
+ &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;An operating system is the most crucial component of a computer&amp;rsquo;s software stack, that brokers communication between software and hardware. It acts as the intermediary between applications, programs, and user commands, and the hardware the computer is running on. It manages scheduling CPU time and memory, as well as abstracting numerous other components of a system in a way that may be consumed more easily by software installed. There have been hundreds of different operating systems in the last 50 years, but the biggest names in the space are Windows, macOS, Unix, and Linux.&lt;/p&gt;</description></item><item><title>Legacy Blog, Imported!</title><link>https://therealgill.com/blog/legacy-blog-imported/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/legacy-blog-imported/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;I cannot overstate how nice it is to use AI sometimes. Sure, you &lt;em&gt;could&lt;/em&gt; use it too much, but it is excellent at doing the tedious work of parsing WordPress exports, merging table data, and reformatting Markdown.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Here we are again. Just a few days ago I posted that the &lt;a href="https://therealgill.com/blog/experience-points-resurrected/" &gt;Experience Points site had been resurrected&lt;/a&gt;. I just did the same thing with the old posts from TheRealGill. Are they worth reading? Nah, mostly not. But, it feels better to me to have them accessible than for them to just be lost inside a MariaDB database.&lt;/p&gt;</description></item><item><title>Experience Points: Resurrected!</title><link>https://therealgill.com/blog/experience-points-resurrected/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/experience-points-resurrected/</guid><description>&lt;h1 id="background"&gt;
