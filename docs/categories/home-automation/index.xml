@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home-Automation on [TheRealGill]</title><link>https://therealgill.com/categories/home-automation/</link><description>Recent content in Home-Automation on [TheRealGill]</description><generator>Hugo</generator><language>en</language><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://therealgill.com/categories/home-automation/index.xml" rel="self" type="application/rss+xml"/><item><title>A Web App for a 20-Year-Old Thermostat</title><link>https://therealgill.com/blog/a-web-app-for-a-20-year-old-thermostat/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://therealgill.com/blog/a-web-app-for-a-20-year-old-thermostat/</guid><description>&lt;h2 id="tldr"&gt;
+ TLDR
+ &lt;a class="heading-link" href="#tldr"&gt;
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"&gt;&lt;/i&gt;
+ &lt;span class="sr-only"&gt;Link to heading&lt;/span&gt;
+ &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;I wrote a web app for my Carrier ComfortZone II zoning system. It runs in a Docker container on my Unraid server, talks to the HVAC panel over a little USB adapter, and gives me a dashboard, history charts, alerts, and Home Assistant integration. It is free, open source, and (as of this writing) it is in the Unraid app store. Why? How? Did anything catch fire? Read on!&lt;/p&gt;</description></item></channel></rss>
