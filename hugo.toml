@@ -1,4 +1,5 @@
 baseURL = 'https://therealgill.com/'
+locale = 'en-US'
 title = '[TheRealGill]'
 theme = "hugo-coder"
 defaultContentLanguage = "en"
